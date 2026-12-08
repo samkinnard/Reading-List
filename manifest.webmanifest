@@ -1,0 +1,20 @@
+{
+  "name": "ReadSheet",
+  "short_name": "ReadSheet",
+  "description": "Track the books you read.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#E9EFF6",
+  "theme_color": "#14233D",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
